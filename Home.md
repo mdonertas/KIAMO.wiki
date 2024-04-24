@@ -2,7 +2,7 @@
 
 **KIAMO (Killifish Immune Ageing MultiOmics)** is a web-based analytical tool designed to explore the effects of ageing on gene expression in killifish (GRZ-AD strain) at the proteomics and single-cell RNA sequencing (scRNA-Seq) levels. This platform allows researchers to investigate gene expression changes associated with ageing in killifish kidney marrow and plasma.
 
-**[Access here](genome.leibniz-fli.de/shiny/kiamo)**
+**[Access here](https://genome.leibniz-fli.de/shiny/kiamo)**
 
 ## Getting Started
 ### Selecting a Gene
