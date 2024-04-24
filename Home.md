@@ -44,7 +44,7 @@ Let's assume we are interested in genes that show an increase with age in kidney
 - Increase with age in kidney marrow
 - Significant change with age in kidney marrow
 
-![image](https://github.com/mdonertas/KIAMO/assets/25200633/7f0eec36-8fba-4a1f-b57e-38ad97ecfdc5)
+![image](https://github.com/mdonertas/KIAMO/assets/25200633/24080732-12d1-4a1e-985a-ff24015c6000)
 
 Upon some exploration, we may encounter cases with discrepant expression patterns in proteomics and scRNASeq, like in the case of SOD1, superoxide dismutase 1, which shows an increase in expression at the proteomics level while the expression levels or the prevalence across cells seem to be stable or reverse*. This may indicate potential changes at the bulk level either due to cell composition changes or translation differences. KIAMO can be used as an initial exploration tool for further hypothesis generation.
 
@@ -54,5 +54,6 @@ Upon some exploration, we may encounter cases with discrepant expression pattern
 
 Using KIAMO, we can explore the expression of different proteins we are interested in and how their expression changes with age in plasma and kidney marrow at the protein level. We can also explore cell-type specificity using scRNAseq data. For example, we can use this tool to explore the expression of the proliferation-associated gene PCNA.
 
-![image](https://github.com/mdonertas/KIAMO/assets/25200633/219a8cb1-b597-463a-80d3-2cc84266594c)
+![image](https://github.com/mdonertas/KIAMO/assets/25200633/eebbdd9f-e7a0-47e6-8a57-5ab863d3c56b)
+
 
